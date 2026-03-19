@@ -1,0 +1,17 @@
+{
+  "name": "task-api",
+  "version": "0.1.0",
+  "description": "Simple task management API for Claude Code demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  }
+}
